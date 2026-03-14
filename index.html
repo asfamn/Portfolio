@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/skills.css" />
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <title>Amir Asyraaf | Portfolio</title>
+  </head>
+  <body style="background: var(--body-bg); background-attachment: fixed;">
+    <!--Header-->
+    <header class="l-header">
+      <nav class="nav bd-grid">
+        <div>
+          <a href="#" class="nav_logo">Amir Asyraaf</a>
+        </div>
+
+        <div class="nav_menu" id="nav-menu">
+          <ul class="nav_list">
+            <li class="nav_item">
+              <a href="#home" class="nav_link active">Home</a>
+            </li>
+            <li class="nav_item">
+              <a href="#experience" class="nav_link">Experience</a>
+            </li>
+            <li class="nav_item">
+              <a href="#skill" class="nav_link">Skills</a>
+            </li>
+            <li class="nav_item">
+              <a href="#projects" class="nav_link">Projects</a>
+            </li>
+            <li class="nav_item">
+              <a href="#contact" class="nav_link">Contact</a>
+            </li>
+            <!-- Theme Toggle -->
+            <li><i class='bx bx-moon change-theme' id="theme-button"></i></li>
+          </ul>
+        </div>
+
+        <div class="nav_toggle" id="nav-toggle">
+          <i class="bx bx-menu"></i>
+        </div>
+      </nav>
+    </header>
+
+    <main class="l-main">
+      <!--Home-->
+      <section class="home" id="home" style="height: auto; min-height: 100vh; padding: 8rem 0 4rem;">
+        <div class="home_container bd-grid">
+          <div class="home_data">
+            <h1 class="home_title">
+              <span style="font-size: var(--h3-font-size); font-weight: 500; color: var(--text-color); display: block; margin-bottom: 0.5rem;">Hi, I'm</span>
+              <span class="home_title-color typewriter" data-words='["Amir Asyraaf"]' data-wait="2000"></span>
+            </h1>
+            <h3 class="home_subtitle" style="font-size: var(--h2-font-size); color: var(--first-color); margin-bottom: var(--mb-2); font-weight: 600;">Graphic Designer</h3>
+            <p class="home_description" style="margin-bottom: var(--mb-4); color: var(--text-color); max-width: 600px;">
+              A Multimedia Computing graduate from Universiti Teknologi MARA, deeply passionate about the synergy between technology and design. I specialize in bridging creative vision with technical execution, crafting digital experiences that are as functional as they are visually engaging. I am driven by the challenge of creating innovative solutions across both digital and physical design landscapes.
+            </p>
+
+            <div class="home_social">
+              <a href="#" class="home_social-icon"><i class="bx bxl-linkedin"></i></a>
+              <a href="#" class="home_social-icon"><i class="bx bxl-github"></i></a>
+              <a href="#" class="home_social-icon"><i class="bx bxl-instagram"></i></a>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <a href="#contact" class="button">Contact Me</a>
+                <a href="#" class="button" style="background: transparent; border: 2px solid var(--first-color); color: var(--dark-color);">Download CV</a>
+            </div>
+          </div>
+
+          <div class="home_img">
+            <img src="assets/img/Profile_Image.jpg" alt="Amir Asyraaf Profile" />
+          </div>
+        </div>
+      </section>
+
+      <!--Experience-->
+      <section class="experience section" id="experience">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="experience_container bd-grid">
+            <div class="experience_content glass">
+                <div class="experience_header">
+                    <h3 class="experience_title">Graphic Designer</h3>
+                    <span class="experience_company">OMAF Apparel | February 2025 – Present</span>
+                </div>
+                <ul class="experience_list">
+                    <li>Collaborate with sales teams and clients to transform business requirements into effective visual designs.</li>
+                    <li>Design apparel graphics including sublimation jerseys, jackets, and custom merchandise for clients and events.</li>
+                    <li>Create marketing materials such as posters, banners, and promotional visuals for campaigns and brand promotion.</li>
+                    <li>Develop product catalogs based on current apparel trends to support sales presentations and client proposals.</li>
+                    <li>Assist in managing design assets and branding for events such as fun runs, including race jerseys and promotional materials.</li>
+                    <li>Assist in operating and preparing files for sublimation printing, ensuring designs are optimized for production.</li>
+                </ul>
+            </div>
+
+            <div class="experience_content glass">
+                <div class="experience_header">
+                    <h3 class="experience_title">Information Technology Intern</h3>
+                    <span class="experience_company">Asia Debut Technology Sdn Bhd | March 2024 - June 2024</span>
+                </div>
+                <ul class="experience_list">
+                    <li>Collaborated with cross-functional teams to ensure seamless integration and implementation of features.</li>
+                    <li>Planned and executed data migration from legacy systems to new platforms, ensuring data integrity.</li>
+                    <li>Identified, prioritized, and resolved software bugs to maintain application stability.</li>
+                    <li>Developed and deployed new features based on stakeholder requirements to enhance user experience.</li>
+                </ul>
+            </div>
+
+            <div class="experience_content glass">
+                <div class="experience_header">
+                    <h3 class="experience_title">Information Technology Intern</h3>
+                    <span class="experience_company">Pejabat Pengarah Tanah dan Galian Terengganu | July 2020 - February 2021</span>
+                </div>
+                <ul class="experience_list">
+                    <li>Provided technical assistance to staff, troubleshooting and resolving hardware issues.</li>
+                    <li>Designed and developed a modern system to replace outdated software, improving efficiency and scalability.</li>
+                </ul>
+            </div>
+        </div>
+      </section>
+
+      <!--Skills-->
+      <section class="skills section" id="skill">
+        <h2 class="skills_title bd-grid">Skills & Technologies</h2>
+
+        <div class="skills_grid bd-grid">
+            <!-- Languages -->
+            <div class="skills_column">
+                <h3 class="skills_category">Languages</h3>
+                <div class="skill_card">
+                    <i class='bx bxl-python'></i>
+                    <span class="skill_text">Python</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-javascript'></i>
+                    <span class="skill_text">JavaScript</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-postgresql'></i>
+                    <span class="skill_text">SQL</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-html5'></i>
+                    <span class="skill_text">HTML/CSS</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-java'></i>
+                    <span class="skill_text">Java</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-c-plus-plus'></i>
+                    <span class="skill_text">C++</span>
+                </div>
+            </div>
+
+            <!-- Creative Design & Video -->
+            <div class="skills_column">
+                <h3 class="skills_category">Creative Design</h3>
+                <div class="skill_card">
+                    <i class='bx bxs-paint'></i>
+                    <span class="skill_text">Canva</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxs-video'></i>
+                    <span class="skill_text">CapCut</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bx-movie-play'></i>
+                    <span class="skill_text">DaVinci Resolve</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-adobe'></i>
+                    <span class="skill_text">Adobe Photoshop</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bx-vector'></i>
+                    <span class="skill_text">Adobe Illustrator</span>
+                </div>
+            </div>
+
+            <!-- Web Tools -->
+            <div class="skills_column">
+                <h3 class="skills_category">Web & Tech Tools</h3>
+                <div class="skill_card">
+                    <i class='bx bxl-figma'></i>
+                    <span class="skill_text">Figma</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-git'></i>
+                    <span class="skill_text">Git & GitHub</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bxl-visual-studio'></i>
+                    <span class="skill_text">VS Code</span>
+                </div>
+                <div class="skill_card">
+                    <i class='bx bx-code-block'></i>
+                    <span class="skill_text">Responsive Design</span>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!--Projects-->
+      <section class="projects section" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project_container bd-grid">
+          <div class="project_card glass">
+            <div class="project_img">
+                <img src="assets/img/Profile2.png" alt="Project 1">
+            </div>
+            <div class="project_data">
+                <h3 class="project_title">E-Commerce UI</h3>
+                <p class="project_description">A modern shopping experience designed with user-centric principles.</p>
+                <a href="#" class="button button-small">View Project</a>
+            </div>
+          </div>
+
+          <div class="project_card glass">
+            <div class="project_img">
+                <img src="assets/img/Profile2.png" alt="Project 2">
+            </div>
+            <div class="project_data">
+                <h3 class="project_title">Portfolio Website</h3>
+                <p class="project_description">A clean and professional portfolio showcasing creative works.</p>
+                <a href="#" class="button button-small">View Project</a>
+            </div>
+          </div>
+
+          <div class="project_card glass">
+            <div class="project_img">
+                <img src="assets/img/Profile2.png" alt="Project 3">
+            </div>
+            <div class="project_data">
+                <h3 class="project_title">Task Management App</h3>
+                <p class="project_description">An intuitive productivity tool for managing daily workflows.</p>
+                <a href="#" class="button button-small">View Project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Contact-->
+      <section class="contact section" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact_container bd-grid">
+          <div class="contact_info glass">
+            <h3 class="contact_subtitle">EMAIL</h3>
+            <span class="contact_text">amir.inbox720@gmail.com</span>
+
+            <h3 class="contact_subtitle">PHONE</h3>
+            <span class="contact_text">+60 12-345 6789</span>
+          </div>
+
+          <form action="" class="contact_form glass">
+            <div class="contact_inputs">
+              <input type="text" placeholder="Name" class="contact_input" />
+              <input type="email" placeholder="Email" class="contact_input" />
+            </div>
+            <textarea
+              name=""
+              id=""
+              cols="0"
+              rows="10"
+              placeholder="Message"
+              class="contact_input"
+            ></textarea>
+            <input type="submit" value="Send Message" class="contact_button" />
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="footer">
+      <div class="footer_container bd-grid">
+        <div class="footer_data">
+          <h2 class="footer_title">AMIR ASYRAAF</h2>
+          <p class="footer_text">
+            Building digital experiences that matter.
+          </p>
+        </div>
+
+        <div class="footer_social">
+          <a href="#" class="footer_icon"><i class="bx bxl-facebook"></i></a>
+          <a href="#" class="footer_icon"><i class="bx bxl-instagram"></i></a>
+          <a href="#" class="footer_icon"><i class="bx bxl-twitter"></i></a>
+        </div>
+      </div>
+      <p class="footer_copy">&#169; 2026 Amir Asyraaf. All rights reserved.</p>
+    </footer>
+
+    <!-- Scroll Reveal-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Main JS-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

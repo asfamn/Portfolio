@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Poppins:wght@400;600;700&display=swap');
+
+#skill {
+    padding: 6rem 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.skills_title {
+    font-size: var(--h2-font-size);
+    color: var(--dark-color);
+    margin-bottom: 3rem;
+    text-align: left;
+    position: relative;
+}
+
+.skills_title span {
+    color: var(--first-color);
+    font-family: 'Fira Code', monospace;
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.skills_grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+}
+
+@media screen and (min-width: 768px) {
+    .skills_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .skills_grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.skills_column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.skills_category {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.skills_category::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 40px;
+    background-color: var(--first-color);
+    margin-left: 1rem;
+    border-radius: 10px;
+}
+
+.skill_card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 0.8rem 1.2rem;
+    transition: all 0.3s ease;
+    cursor: default;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.skill_card:hover {
+    transform: translateY(-5px);
+    border-color: var(--first-color);
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 25px rgba(125, 145, 104, 0.2);
+}
+
+.skill_card i {
+    color: var(--first-color);
+    font-size: 1.4rem;
+    transition: 0.3s;
+}
+
+.skill_card:hover i {
+    transform: scale(1.1);
+}
+
+.skill_text {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--dark-color);
+}
